@@ -1,0 +1,7 @@
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\bin\Debug\Employee Payroll System.exe.config
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\bin\Debug\Employee Payroll System.exe
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\bin\Debug\Employee Payroll System.pdb
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\obj\Debug\Employee Payroll System.csproj.AssemblyReference.cache
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\obj\Debug\Employee Payroll System.csproj.CoreCompileInputs.cache
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\obj\Debug\Employee Payroll System.exe
+C:\Users\HARSH\source\repos\Employee Payroll System\Employee Payroll System\obj\Debug\Employee Payroll System.pdb
